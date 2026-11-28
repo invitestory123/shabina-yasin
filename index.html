@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="only light" />
+  <title>Shabina Faiz &amp; Md. Yasin Khan — Wedding Invitation</title>
+  <meta name="description" content="In the name of ALLAH, the Most Gracious, the Most Merciful — You are cordially invited to the Wedding Ceremony of Shabina Faiz &amp; Md. Yasin Khan on 18th March 2027 in Patna." />
+  <meta property="og:title" content="Shabina Faiz &amp; Md. Yasin Khan — Wedding Invitation" />
+  <meta property="og:description" content="Haldi &amp; Mehndi on 17 March 2027 and Nikah on 18 March 2027 at The Royal Bihar Hotel, Patna." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fdf6ef'/%3E%3Cpath d='M36 14a16 16 0 1 0 14 23.6A13 13 0 1 1 36 14Z' fill='%23a4523d'/%3E%3C/svg%3E" />
+  <link rel="preload" as="image" href="./assets/envelope-closed.webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="./assets/envelope-open.webp" />
+  <link rel="stylesheet" href="./assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="sy-root">
+    <audio id="bgm-audio" src="./assets/bgm.mp3" loop preload="none" aria-hidden="true"></audio>
+
+    <button id="music-btn" type="button" class="sy-music" aria-label="Turn music on" title="Turn music on">
+      <svg id="music-icon-off" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"></path>
+        <line x1="22" x2="16" y1="9" y2="15"></line>
+        <line x1="16" x2="22" y1="9" y2="15"></line>
+      </svg>
+      <svg id="music-icon-on" style="display:none" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="8" cy="18" r="4"></circle>
+        <path d="M12 18V2l7 4"></path>
+      </svg>
+      <span class="sy-music-ring" aria-hidden="true"></span>
+    </button>
+
+    <div id="gate" class="sy-gate" role="dialog" aria-modal="true" aria-label="Tap the envelope to open your invitation">
+      <div class="sy-gate-veil" aria-hidden="true"></div>
+      <p id="gate-salam" class="sy-gate-salam" lang="ar" dir="rtl" style="opacity:1">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ</p>
+      <p id="gate-eyebrow" class="sy-gate-eyebrow" style="opacity:1">Wedding Invitation of Shabina &amp; Yasin</p>
+      <button id="gate-env-btn" type="button" class="sy-gate-env" aria-label="Open your invitation">
+        <img id="gate-env-closed" src="./assets/envelope-closed.webp" alt="" aria-hidden="true" draggable="false" fetchpriority="high" style="opacity:1" />
+        <img id="gate-env-open" src="./assets/envelope-open.webp" alt="" aria-hidden="true" draggable="false" style="opacity:0" />
+      </button>
+      <p id="gate-hint" class="sy-gate-hint" style="opacity:0">Tap to open</p>
+    </div>
+
+    <div class="sy-silk" aria-hidden="true"></div>
+    <div class="sy-veil" aria-hidden="true"></div>
+
+    <div class="sy-scroll">
+      <section id="sy-home" class="sy-home">
+        <div class="sy-bismillah" role="img" aria-label="Bismillah ir-Rahman ir-Rahim"></div>
+        <p class="sy-basmala">In the name of ALLAH, the Most Gracious, the Most Merciful</p>
+
+        <div class="sy-couple">
+          <h1 class="sy-name">Shabina Faiz</h1>
+          <div class="sy-and-row">
+            <span class="sy-dot"></span>
+            <span class="sy-and">&amp;</span>
+            <span class="sy-dot"></span>
+          </div>
+          <h1 class="sy-name sy-name-b">Md. Yasin Khan</h1>
+        </div>
+
+        <div class="sy-meta">
+          <div class="sy-meta-row">
+            <span class="sy-meta-icon">
+              <svg viewBox="0 0 50 50" aria-hidden="true">
+                <path fill="currentColor" d="M 12 0 C 10.90625 0 10 0.90625 10 2 L 10 4 L 4 4 C 3.476563 4 2.945313 4.191406 2.570313 4.570313 C 2.191406 4.945313 2 5.476563 2 6 L 2 46 C 2 46.523438 2.191406 47.054688 2.570313 47.433594 C 2.945313 47.808594 3.476563 48 4 48 L 46 48 C 46.523438 48 47.054688 47.808594 47.433594 47.433594 C 47.808594 47.054688 48 46.523438 48 46 L 48 6 C 48 5.476563 47.808594 4.945313 47.433594 4.570313 C 47.054688 4.191406 46.523438 4 46 4 L 40 4 L 40 2 C 40 0.90625 39.09375 0 38 0 L 36 0 C 34.90625 0 34 0.90625 34 2 L 34 4 L 16 4 L 16 2 C 16 0.90625 15.09375 0 14 0 Z M 12 2 L 14 2 L 14 8 L 12 8 Z M 36 2 L 38 2 L 38 8 L 36 8 Z M 4 6 L 10 6 L 10 8 C 10 9.09375 10.90625 10 12 10 L 14 10 C 15.09375 10 16 9.09375 16 8 L 16 6 L 34 6 L 34 8 C 34 9.09375 34.90625 10 36 10 L 38 10 C 39.09375 10 40 9.09375 40 8 L 40 6 L 46 6 L 46 13 L 4 13 Z M 4 15 L 46 15 L 46 46 L 4 46 Z M 10 19 L 10 42 L 40 42 L 40 19 Z M 12 21 L 17 21 L 17 26 L 12 26 Z M 19 21 L 24 21 L 24 26 L 19 26 Z M 26 21 L 31 21 L 31 26 L 26 26 Z M 33 21 L 38 21 L 38 26 L 33 26 Z M 12 28 L 17 28 L 17 33 L 12 33 Z M 19 28 L 24 28 L 24 33 L 19 33 Z M 26 28 L 31 28 L 31 33 L 26 33 Z M 33 28 L 38 28 L 38 33 L 33 33 Z M 12 35 L 17 35 L 17 40 L 12 40 Z M 19 35 L 24 35 L 24 40 L 19 40 Z M 26 35 L 31 35 L 31 40 L 26 40 Z M 33 35 L 38 35 L 38 40 L 33 40 Z"></path>
+              </svg>
+            </span>
+            <span class="sy-meta-text">THURSDAY, 18 MARCH 2027</span>
+          </div>
+          <div class="sy-moon-divider" aria-hidden="true"><span class="sy-moon"></span></div>
+          <div class="sy-meta-row">
+            <span class="sy-meta-icon">
+              <svg viewBox="0 0 50 50" aria-hidden="true">
+                <path fill="currentColor" d="M 8.6738281 0 L 7.5507812 2.3320312 L 5 2.6386719 L 6.9394531 4.3613281 L 6.4296875 7 L 8.6738281 5.6816406 L 10.917969 7 L 10.408203 4.3613281 L 12.347656 2.6386719 L 9.796875 2.3320312 L 8.6738281 0 z M 10.917969 7 L 9.3007812 7 C 6.3730036 7 4 9.3730039 4 12.300781 L 4 45 A 1.0001 1.0001 0 0 0 5 46 L 45 46 A 1.0001 1.0001 0 0 0 46 45 L 46 12.300781 C 46 9.3730039 43.626997 7 40.699219 7 L 39.082031 7 L 35.408203 7 L 30.917969 7 L 27.244141 7 L 22.755859 7 L 19.082031 7 L 14.591797 7 L 10.917969 7 z M 14.591797 7 L 16.837891 5.6816406 L 19.082031 7 L 18.570312 4.3613281 L 20.509766 2.6386719 L 17.958984 2.3320312 L 16.837891 0 L 15.714844 2.3320312 L 13.162109 2.6386719 L 15.101562 4.3613281 L 14.591797 7 z M 22.755859 7 L 25 5.6816406 L 27.244141 7 L 26.734375 4.3613281 L 28.673828 2.6386719 L 26.121094 2.3320312 L 25 0 L 23.878906 2.3320312 L 21.326172 2.6386719 L 23.265625 4.3613281 L 22.755859 7 z M 30.917969 7 L 33.162109 5.6816406 L 35.408203 7 L 34.898438 4.3613281 L 36.837891 2.6386719 L 34.285156 2.3320312 L 33.162109 0 L 32.041016 2.3320312 L 29.490234 2.6386719 L 31.429688 4.3613281 L 30.917969 7 z M 39.082031 7 L 41.326172 5.6816406 L 43.570312 7 L 43.060547 4.3613281 L 45 2.6386719 L 42.449219 2.3320312 L 41.326172 0 L 40.203125 2.3320312 L 37.652344 2.6386719 L 39.591797 4.3613281 L 39.082031 7 z M 9.3007812 9 L 40.699219 9 C 42.571441 9 44 10.428559 44 12.300781 L 44 44 L 29 44 L 29 36 A 1.0001 1.0001 0 0 0 28 35 L 22 35 A 1.0001 1.0001 0 0 0 21 36 L 21 44 L 6 44 L 6 12.300781 C 6 10.428559 7.4285592 9 9.3007812 9 z M 10 11 A 1.0001 1.0001 0 0 0 9 12 L 9 16 A 1.0001 1.0001 0 0 0 10 17 L 16 17 A 1.0001 1.0001 0 0 0 17 16 L 17 12 A 1.0001 1.0001 0 0 0 16 11 L 10 11 z M 22 11 A 1.0001 1.0001 0 0 0 21 12 L 21 16 A 1.0001 1.0001 0 0 0 22 17 L 28 17 A 1.0001 1.0001 0 0 0 29 16 L 29 12 A 1.0001 1.0001 0 0 0 28 11 L 22 11 z M 34 11 A 1.0001 1.0001 0 0 0 33 12 L 33 16 A 1.0001 1.0001 0 0 0 34 17 L 40 17 A 1.0001 1.0001 0 0 0 41 16 L 41 12 A 1.0001 1.0001 0 0 0 40 11 L 34 11 z M 11 13 L 15 13 L 15 15 L 11 15 L 11 13 z M 23 13 L 27 13 L 27 15 L 23 15 L 23 13 z M 35 13 L 39 13 L 39 15 L 35 15 L 35 13 z M 10 19 A 1.0001 1.0001 0 0 0 9 20 L 9 24 A 1.0001 1.0001 0 0 0 10 25 L 16 25 A 1.0001 1.0001 0 0 0 17 24 L 17 20 A 1.0001 1.0001 0 0 0 16 19 L 10 19 z M 22 19 A 1.0001 1.0001 0 0 0 21 20 L 21 24 A 1.0001 1.0001 0 0 0 22 25 L 28 25 A 1.0001 1.0001 0 0 0 29 24 L 29 20 A 1.0001 1.0001 0 0 0 28 19 L 22 19 z M 34 19 A 1.0001 1.0001 0 0 0 33 20 L 33 24 A 1.0001 1.0001 0 0 0 34 25 L 40 25 A 1.0001 1.0001 0 0 0 41 24 L 41 20 A 1.0001 1.0001 0 0 0 40 19 L 34 19 z M 11 21 L 15 21 L 15 23 L 11 23 L 11 21 z M 23 21 L 27 21 L 27 23 L 23 23 L 23 21 z M 35 21 L 39 21 L 39 23 L 35 23 L 35 21 z M 10 27 A 1.0001 1.0001 0 0 0 9 28 L 9 32 A 1.0001 1.0001 0 0 0 10 33 L 16 33 A 1.0001 1.0001 0 0 0 17 32 L 17 28 A 1.0001 1.0001 0 0 0 16 27 L 10 27 z M 22 27 A 1.0001 1.0001 0 0 0 21 28 L 21 32 A 1.0001 1.0001 0 0 0 22 33 L 28 33 A 1.0001 1.0001 0 0 0 29 32 L 29 28 A 1.0001 1.0001 0 0 0 28 27 L 22 27 z M 34 27 A 1.0001 1.0001 0 0 0 33 28 L 33 32 A 1.0001 1.0001 0 0 0 34 33 L 40 33 A 1.0001 1.0001 0 0 0 41 32 L 41 28 A 1.0001 1.0001 0 0 0 40 27 L 34 27 z M 11 29 L 15 29 L 15 31 L 11 31 L 11 29 z M 23 29 L 27 29 L 27 31 L 23 31 L 23 29 z M 35 29 L 39 29 L 39 31 L 35 31 L 35 29 z M 10 35 A 1.0001 1.0001 0 0 0 9 36 L 9 40 A 1.0001 1.0001 0 0 0 10 41 L 16 41 A 1.0001 1.0001 0 0 0 17 40 L 17 36 A 1.0001 1.0001 0 0 0 16 35 L 10 35 z M 34 35 A 1.0001 1.0001 0 0 0 33 36 L 33 40 A 1.0001 1.0001 0 0 0 34 41 L 40 41 A 1.0001 1.0001 0 0 0 41 40 L 41 36 A 1.0001 1.0001 0 0 0 40 35 L 34 35 z M 11 37 L 15 37 L 15 39 L 11 39 L 11 37 z M 23 37 L 27 37 L 27 44 L 23 44 L 23 37 z M 35 37 L 39 37 L 39 39 L 35 39 L 35 37 z"></path>
+              </svg>
+            </span>
+            <span class="sy-meta-text">The Royal Bihar Hotel</span>
+            <span class="sy-meta-sub">Nearby AIIMS, Khagual Road &middot; Patna</span>
+          </div>
+        </div>
+
+        <div class="sy-card sy-invcard">
+          <p class="sy-inv-hosts">Mr. &amp; Mrs Faiz Ahmad &amp; Mr. &amp; Mrs Mofiz Ahmad</p>
+          <p class="sy-inv-req">cordially invite</p>
+          <p id="inv-guest-name" class="sy-inv-guest">Our Cherished Guest</p>
+          <p class="sy-inv-req">to the Wedding Ceremony of our beloved daughter</p>
+
+          <div class="sy-inv-block">
+            <p class="sy-inv-name">Shabina Faiz</p>
+            <p class="sy-inv-parents">(D/O - Mr. &amp; Mrs Faiz Ahmad)</p>
+          </div>
+
+          <p class="sy-inv-to">&amp;</p>
+
+          <div class="sy-inv-block">
+            <p class="sy-inv-name">Md. Yasin Khan</p>
+            <p class="sy-inv-parents">(S/O - Md. Abrar Khan)</p>
+          </div>
+
+          <div class="sy-orn" aria-hidden="true">
+            <span class="sy-orn-ln"></span>
+            <span class="sy-orn-dm"></span>
+            <span class="sy-orn-ln sy-orn-ln-r"></span>
+          </div>
+
+          <p class="sy-inv-ia">Insha Allah</p>
+          <p class="sy-inv-when">Thursday, the 18th of March 2027</p>
+          <p class="sy-inv-when">Nikah at 9.00 p.m. &middot; Reception from 8.00 p.m.</p>
+          <p class="sy-inv-where">The Royal Bihar Hotel, Nearby AIIMS, Khagual Road, Patna</p>
+          <p class="sy-inv-note">Haldi &amp; Mehndi &middot; Wednesday, 17th March 2027 at 7.30 p.m.</p>
+        </div>
+      </section>
+
+      <section id="sy-verse" class="sy-section sy-verse-sec">
+        <div class="sy-card sy-verse-card">
+          <p class="sy-verse-ar" lang="ar" dir="rtl">وَخَلَقْنَاكُمْ أَزْوَاجًا</p>
+          <div class="sy-orn" aria-hidden="true">
+            <span class="sy-orn-ln"></span>
+            <span class="sy-orn-dm"></span>
+            <span class="sy-orn-ln sy-orn-ln-r"></span>
+          </div>
+          <p class="sy-verse-en">&ldquo;And We created you in pairs.&rdquo;</p>
+          <p class="sy-verse-src">Surah An-Naba &middot; 78:8</p>
+        </div>
+      </section>
+
+      <section id="sy-countdown" class="sy-section">
+        <p class="sy-sec-eyebrow">counting down to the big day</p>
+        <h2 class="sy-sec-title">The Countdown</h2>
+        <div class="sy-sec-rule" aria-hidden="true"><span class="sy-moon"></span></div>
+        <div id="countdown-grid" class="sy-count">
+          <div class="sy-count-cell"><div class="sy-count-card"><span id="cd-days" class="sy-count-num">00</span><span class="sy-count-lab">Days</span></div></div>
+          <div class="sy-count-cell"><div class="sy-count-card"><span id="cd-hours" class="sy-count-num">00</span><span class="sy-count-lab">Hours</span></div></div>
+          <div class="sy-count-cell"><div class="sy-count-card"><span id="cd-mins" class="sy-count-num">00</span><span class="sy-count-lab">Minutes</span></div></div>
+          <div class="sy-count-cell"><div class="sy-count-card"><span id="cd-secs" class="sy-count-num">00</span><span class="sy-count-lab">Seconds</span></div></div>
+        </div>
+      </section>
+
+      <section id="sy-events" class="sy-section">
+        <p class="sy-sec-eyebrow">the celebration</p>
+        <h2 class="sy-sec-title">Events</h2>
+        <div class="sy-sec-rule" aria-hidden="true"><span class="sy-moon"></span></div>
+
+        <div class="sy-cards">
+          <div class="sy-card sy-event-card">
+            <span class="sy-event-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                <path d="M20 3v4"></path>
+                <path d="M22 5h-4"></path>
+                <path d="M4 17v2"></path>
+                <path d="M5 18H3"></path>
+              </svg>
+            </span>
+            <div class="sy-event-title">Haldi &amp; Mehndi</div>
+            <div class="sy-orn" aria-hidden="true">
+              <span class="sy-orn-ln"></span>
+              <span class="sy-orn-dm"></span>
+              <span class="sy-orn-ln sy-orn-ln-r"></span>
+            </div>
+            <div class="sy-event-time">17.03.2027 &middot; 07:30 PM</div>
+            <div class="sy-event-venue">Maryam Enclave, Flat-204, Sadar Colony, Phulwarisharif, Patna</div>
+            <div class="sy-event-desc">An evening of colour, mehndi, and joyful family blessings ahead of the wedding.</div>
+          </div>
+
+          <div class="sy-card sy-event-card">
+            <span class="sy-event-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 5h4"></path>
+                <path d="M20 3v4"></path>
+                <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path>
+              </svg>
+            </span>
+            <div class="sy-event-title">Nikah</div>
+            <div class="sy-orn" aria-hidden="true">
+              <span class="sy-orn-ln"></span>
+              <span class="sy-orn-dm"></span>
+              <span class="sy-orn-ln sy-orn-ln-r"></span>
+            </div>
+            <div class="sy-event-time">18.03.2027 &middot; 09:00 PM</div>
+            <div class="sy-event-venue">The Royal Bihar Hotel, Nearby AIIMS, Khagual Road, Patna</div>
+            <div class="sy-event-desc">The sacred Nikah ceremony and wedding dinner celebrating Shabina Faiz &amp; Md. Yasin Khan.</div>
+          </div>
+        </div>
+
+        <div id="cal-widget" class="sy-cal">
+          <div class="sy-cal-box">
+            <button id="cal-trigger" type="button" class="sy-cal-trigger" aria-haspopup="menu" aria-expanded="false" aria-controls="cal-menu">
+              <span class="sy-cal-disc">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8 2v4"></path>
+                  <path d="M16 2v4"></path>
+                  <rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                  <path d="M3 10h18"></path>
+                  <path d="M8 14h.01"></path>
+                  <path d="M12 14h.01"></path>
+                  <path d="M16 14h.01"></path>
+                  <path d="M8 18h.01"></path>
+                  <path d="M12 18h.01"></path>
+                  <path d="M16 18h.01"></path>
+                </svg>
+              </span>
+              <span class="sy-cal-text">
+                <span class="sy-cal-title">Add to Calendar</span>
+                <span id="cal-sub" class="sy-cal-sub">Save the date to your calendar</span>
+              </span>
+              <span class="sy-cal-chev" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m6 9 6 6 6-6"></path>
+                </svg>
+              </span>
+            </button>
+
+            <div id="cal-menu" class="sy-cal-menu-wrap" role="menu">
+              <div class="sy-cal-menu">
+                <a id="cal-google-nikah" class="sy-cal-item" target="_blank" rel="noopener noreferrer" role="menuitem">
+                  <svg class="sy-cal-brand" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="20" y="20" width="160" height="160" fill="#ffffff"></rect>
+                    <rect x="20" y="20" width="160" height="30" fill="#4285F4"></rect>
+                    <rect x="20" y="150" width="160" height="30" fill="#34A853"></rect>
+                    <rect x="20" y="20" width="30" height="160" fill="#1A73E8"></rect>
+                    <rect x="150" y="20" width="30" height="160" fill="#FBBC04"></rect>
+                    <polygon points="150,150 180,150 180,180" fill="#EA4335"></polygon>
+                    <text x="100" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-weight="500" font-size="78" fill="#4285F4">18</text>
+                  </svg>
+                  <span>Google Calendar (Nikah &middot; 18 Mar)</span>
+                  <svg class="sy-cal-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"></path></svg>
+                </a>
+                <a id="cal-google-haldi" class="sy-cal-item" target="_blank" rel="noopener noreferrer" role="menuitem">
+                  <svg class="sy-cal-brand" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="20" y="20" width="160" height="160" fill="#ffffff"></rect>
+                    <rect x="20" y="20" width="160" height="30" fill="#4285F4"></rect>
+                    <rect x="20" y="150" width="160" height="30" fill="#34A853"></rect>
+                    <rect x="20" y="20" width="30" height="160" fill="#1A73E8"></rect>
+                    <rect x="150" y="20" width="30" height="160" fill="#FBBC04"></rect>
+                    <polygon points="150,150 180,150 180,180" fill="#EA4335"></polygon>
+                    <text x="100" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-weight="500" font-size="78" fill="#4285F4">17</text>
+                  </svg>
+                  <span>Google Calendar (Haldi &amp; Mehndi &middot; 17 Mar)</span>
+                  <svg class="sy-cal-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"></path></svg>
+                </a>
+                <button id="cal-ics-btn" type="button" class="sy-cal-item" role="menuitem">
+                  <svg class="sy-cal-brand" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="10" y="10" width="180" height="180" rx="36" ry="36" fill="#FFFFFF" stroke="rgba(0,0,0,0.08)" stroke-width="2"></rect>
+                    <rect x="10" y="10" width="180" height="48" rx="18" fill="#FF3B30"></rect>
+                    <rect x="10" y="34" width="180" height="24" fill="#FF3B30"></rect>
+                    <text x="100" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1" fill="#FFFFFF">MAR</text>
+                    <text x="100" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="96" fill="#111111">18</text>
+                  </svg>
+                  <span>Apple Calendar / Outlook (Both Events)</span>
+                  <svg class="sy-cal-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"></path></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sy-venue" class="sy-section">
+        <p class="sy-sec-eyebrow">how to find us</p>
+        <h2 class="sy-sec-title">The Venue</h2>
+        <div class="sy-sec-rule" aria-hidden="true"><span class="sy-moon"></span></div>
+
+        <div class="sy-card sy-venue-card">
+          <div class="sy-hotel-art" role="img" aria-label="Illustration of The Royal Bihar Hotel"></div>
+          <div class="sy-venue-name">The Royal Bihar Hotel</div>
+          <div class="sy-venue-sub">Patna, Bihar</div>
+          <div class="sy-venue-room">Nikah &middot; 18.03.2027 at 09:00 PM</div>
+          <div class="sy-orn" aria-hidden="true">
+            <span class="sy-orn-ln"></span>
+            <span class="sy-orn-dm"></span>
+            <span class="sy-orn-ln sy-orn-ln-r"></span>
+          </div>
+          <div class="sy-venue-addr">The Royal Bihar Hotel, Nearby AIIMS, Khagual Road, Patna</div>
+          <div class="sy-venue-map">
+            <iframe title="Map of The Royal Bihar Hotel, Patna" src="https://maps.google.com/maps?q=The%20Royal%20Bihar%20Hotel%2C%20Khagaul%20Road%2C%20Patna%2C%20Bihar&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <a class="sy-btn" href="https://www.google.com/maps/search/?api=1&amp;query=The+Royal+Bihar+Hotel+Patna+Bihar" target="_blank" rel="noopener noreferrer">View on Map</a>
+        </div>
+
+        <div class="sy-card sy-venue-card" style="margin-top:28px;">
+          <div class="sy-sec-eyebrow" style="margin-bottom:10px;">Haldi &amp; Mehndi &middot; 17.03.2027 at 07:30 PM</div>
+          <div class="sy-venue-name">Maryam Enclave</div>
+          <div class="sy-venue-sub">Flat-204 &middot; Phulwarisharif, Patna</div>
+          <div class="sy-orn" aria-hidden="true">
+            <span class="sy-orn-ln"></span>
+            <span class="sy-orn-dm"></span>
+            <span class="sy-orn-ln sy-orn-ln-r"></span>
+          </div>
+          <div class="sy-venue-addr">Mariyam Enclave, Sadar Colony, Chunauty Kuan, Phulwari Sharif, Patna, Bihar 801505</div>
+          <div class="sy-venue-map">
+            <iframe title="Map of Maryam Enclave, Phulwari Sharif, Patna" src="https://maps.google.com/maps?q=Mariyam%20Enclave%2C%20Sadar%20Colony%2C%20Chunauty%20Kuan%2C%20Phulwari%20Sharif%2C%20Patna%2C%20Bihar%20801505&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <a class="sy-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Mariyam+Enclave+Sadar+Colony+Chunauty+Kuan+Phulwari+Sharif+Patna+Bihar+801505" target="_blank" rel="noopener noreferrer">View on Map</a>
+        </div>
+      </section>
+
+      <section id="sy-schedule" class="sy-section">
+        <p class="sy-sec-eyebrow">reception itinerary</p>
+        <h2 class="sy-sec-title">Order of the Evening</h2>
+        <div class="sy-sec-rule" aria-hidden="true"><span class="sy-moon"></span></div>
+
+        <div class="sy-card sy-schedule-card">
+          <div class="sy-schedule">
+            <div class="sy-sched-row">
+              <span class="sy-sched-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                  <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <div class="sy-sched-info">
+                <span class="sy-sched-time">08:00 PM</span>
+                <span class="sy-sched-title">Guest Welcome</span>
+                <span class="sy-sched-desc">The reception opens&mdash;we can&rsquo;t wait to greet you at &ldquo;The Royal Bihar Hotel&rdquo;, Patna. Relax, mingle &amp; settle in.</span>
+              </div>
+            </div>
+
+            <div class="sy-sched-row">
+              <span class="sy-sched-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8 22h8"></path>
+                  <path d="M12 11v11"></path>
+                  <path d="m19 3-7 8-7-8Z"></path>
+                </svg>
+              </span>
+              <div class="sy-sched-info">
+                <span class="sy-sched-time">08:15 PM</span>
+                <span class="sy-sched-title">Welcome Drink</span>
+                <span class="sy-sched-desc">Refreshing soft drinks and sweet conversations to round off a beautiful evening.</span>
+              </div>
+            </div>
+
+            <div class="sy-sched-row">
+              <span class="sy-sched-icon">
+                <svg viewBox="0 0 40 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="15" cy="18" r="9.5"></circle>
+                  <circle cx="25" cy="18" r="9.5"></circle>
+                  <path d="M11.5 7.5 15 4l3.5 3.5M15 4V1.5"></path>
+                  <path d="M21.5 7.5 25 4l3.5 3.5M25 4V1.5"></path>
+                </svg>
+              </span>
+              <div class="sy-sched-info">
+                <span class="sy-sched-time">08:30 PM</span>
+                <span class="sy-sched-title">Baraat Arrival</span>
+                <span class="sy-sched-desc">A royal welcome to the GROOM and his Baraat with love and blessing.</span>
+              </div>
+            </div>
+
+            <div class="sy-sched-row">
+              <span class="sy-sched-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 5h4"></path>
+                  <path d="M20 3v4"></path>
+                  <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path>
+                </svg>
+              </span>
+              <div class="sy-sched-info">
+                <span class="sy-sched-time">09:00 PM</span>
+                <span class="sy-sched-title">Nikkah (Wedding Ceremony)</span>
+                <span class="sy-sched-desc">Two hearts say YES, and the celebration begins for Shabina &amp; Yasin, Insha&rsquo;Allah.</span>
+              </div>
+            </div>
+
+            <div class="sy-sched-row">
+              <span class="sy-sched-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"></path>
+                  <path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"></path>
+                  <path d="m2.1 21.8 6.4-6.3"></path>
+                  <path d="m19 5-7 7"></path>
+                </svg>
+              </span>
+              <div class="sy-sched-info">
+                <span class="sy-sched-time">09:30 PM</span>
+                <span class="sy-sched-title">Dinner is Served</span>
+                <span class="sy-sched-desc">Begin with Bismillah and enjoy a feast filled with love, blessings and an evening of Barakah.</span>
+              </div>
+            </div>
+
+            <div class="sy-sched-row">
+              <span class="sy-sched-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 2v2"></path>
+                  <path d="M14 2v2"></path>
+                  <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"></path>
+                  <path d="M6 2v2"></path>
+                </svg>
+              </span>
+              <div class="sy-sched-info">
+                <span class="sy-sched-time">10:00 PM</span>
+                <span class="sy-sched-title">Soft Drink / Coffee Time</span>
+                <span class="sy-sched-desc">Sip, smile and share sweet conversations in an evening filled with Barakah. Cherish the blessings of togetherness and end with Alhamdulillah.</span>
+              </div>
+            </div>
+
+            <div class="sy-sched-row">
+              <span class="sy-sched-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"></path>
+                  <circle cx="12" cy="13" r="3"></circle>
+                </svg>
+              </span>
+              <div class="sy-sched-info">
+                <span class="sy-sched-time">10:30 PM</span>
+                <span class="sy-sched-title">Photo Opportunity</span>
+                <span class="sy-sched-desc">Capture beautiful moments with the newlyweds and shower them with heartfelt duas.</span>
+              </div>
+            </div>
+
+            <div class="sy-sched-row">
+              <span class="sy-sched-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path>
+                </svg>
+              </span>
+              <div class="sy-sched-info">
+                <span class="sy-sched-time">11:00 PM</span>
+                <span class="sy-sched-title">With Heartfelt Thanks</span>
+                <span class="sy-sched-desc">As this blessed evening ends, JazakAllahu Khairan for sharing our joy. May Allah grant you a safe journey home.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sy-rsvp" class="sy-section sy-rsvp">
+        <p class="sy-sec-eyebrow">Kindly reply</p>
+        <h2 class="sy-sec-title">RSVP</h2>
+        <div class="sy-sec-rule" aria-hidden="true"><span class="sy-moon"></span></div>
+
+        <form id="rsvp-form" class="sy-card sy-rsvp-card sy-rsvp-form" novalidate>
+          <p class="sy-rsvp-msg">Your presence on our wedding day is the greatest gift of all. Kindly confirm your attendance below.</p>
+          <div class="sy-orn" aria-hidden="true">
+            <span class="sy-orn-ln"></span>
+            <span class="sy-orn-dm"></span>
+            <span class="sy-orn-ln sy-orn-ln-r"></span>
+          </div>
+
+          <div class="sy-field">
+            <label class="sy-label" for="rsvp-name">Your Name</label>
+            <input id="rsvp-name" class="sy-input" type="text" placeholder="Full name" aria-label="Your name" maxlength="200" required />
+          </div>
+
+          <div class="sy-field">
+            <label class="sy-label" for="rsvp-phone">Mobile Number <span class="sy-opt">(optional)</span></label>
+            <input id="rsvp-phone" class="sy-input" type="tel" placeholder="+91 98765 43210" aria-label="Mobile number" maxlength="30" />
+          </div>
+
+          <div class="sy-field">
+            <label class="sy-label">Will You Attend?</label>
+            <div class="sy-attend">
+              <button id="btn-accept" type="button">Joyfully Accept</button>
+              <button id="btn-decline" type="button">Regretfully Decline</button>
+            </div>
+          </div>
+
+          <div id="guests-field" class="sy-field sy-field-hidden">
+            <label class="sy-label">Number of Guests</label>
+            <div class="sy-stepper">
+              <button id="guest-minus" type="button" aria-label="Fewer guests">&minus;</button>
+              <span id="guest-count">1</span>
+              <button id="guest-plus" type="button" aria-label="More guests">+</button>
+            </div>
+          </div>
+
+          <div id="events-field" class="sy-field sy-field-hidden">
+            <label class="sy-label">Events Attending</label>
+            <div class="sy-events-check">
+              <label class="sy-check-pill">
+                <input id="evt-haldi" type="checkbox" checked />
+                <span>Haldi &amp; Mehndi (17 Mar)</span>
+              </label>
+              <label class="sy-check-pill">
+                <input id="evt-nikah" type="checkbox" checked />
+                <span>Nikah (18 Mar)</span>
+              </label>
+            </div>
+          </div>
+
+          <p id="rsvp-err" class="sy-rsvp-err" style="display:none"></p>
+          <button id="rsvp-submit" type="submit" class="sy-btn">Send RSVP</button>
+        </form>
+
+        <div id="rsvp-thanks" class="sy-card sy-rsvp-card sy-rsvp-thanks" style="display:none">
+          <span class="sy-moon"></span>
+          <h3>Thank You!</h3>
+          <p id="rsvp-thanks-msg">Your reply has been received. We can&rsquo;t wait to celebrate with you!</p>
+        </div>
+      </section>
+
+      <section id="sy-footer" class="sy-section sy-footer">
+        <p class="sy-footer-msg">Your presence on our wedding day is the greatest gift of all.</p>
+        <div class="sy-sec-rule" aria-hidden="true"><span class="sy-moon"></span></div>
+        <p class="sy-contacts-eyebrow">With Heartfelt Compliments</p>
+        <div class="sy-contacts">
+          <div class="sy-contact">
+            <span class="sy-contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s-7.5-5.2-9.6-9.4C.9 8.6 2.5 5 6 5c2 0 3.5 1 4.5 2.4l1.5 2.1 1.5-2.1C14.5 6 16 5 18 5c3.5 0 5.1 3.6 3.6 6.6C19.5 15.8 12 21 12 21z"></path>
+              </svg>
+            </span>
+            <span class="sy-contact-name">Mr. &amp; Mrs Faiz Ahmad</span>
+          </div>
+          <div class="sy-contact">
+            <span class="sy-contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s-7.5-5.2-9.6-9.4C.9 8.6 2.5 5 6 5c2 0 3.5 1 4.5 2.4l1.5 2.1 1.5-2.1C14.5 6 16 5 18 5c3.5 0 5.1 3.6 3.6 6.6C19.5 15.8 12 21 12 21z"></path>
+              </svg>
+            </span>
+            <span class="sy-contact-name">Mr. &amp; Mrs Mofiz Ahmad</span>
+          </div>
+        </div>
+        <p class="sy-jazak-ar" lang="ar" dir="rtl">جَزَاكُمُ اللهُ خَيْرًا</p>
+        <p class="sy-jazak">Jazakallah Khairan</p>
+        <div class="sy-footer-mark" aria-hidden="true">S <span>&amp;</span> Y</div>
+      </section>
+    </div>
+
+    <nav class="sy-nav" aria-label="Sections">
+      <button type="button" class="sy-nav-item sy-active" data-target="sy-home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 21V10l8-6 8 6v11"></path>
+          <path d="M4 21h16"></path>
+          <path d="M9 21v-6h6v6"></path>
+        </svg>
+        <span>HOME</span>
+      </button>
+      <button type="button" class="sy-nav-item" data-target="sy-events">
+        <svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="14" r="6.5"></circle>
+          <circle cx="20" cy="14" r="6.5"></circle>
+          <path d="M9 6l3-3M23 6l-3-3"></path>
+        </svg>
+        <span>EVENTS</span>
+      </button>
+      <button type="button" class="sy-nav-item" data-target="sy-venue">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s7-7.5 7-13a7 7 0 1 0-14 0c0 5.5 7 13 7 13z"></path>
+          <circle cx="12" cy="9" r="2.6"></circle>
+        </svg>
+        <span>VENUE</span>
+      </button>
+      <button type="button" class="sy-nav-item" data-target="sy-rsvp">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="6" width="18" height="13" rx="2"></rect>
+          <path d="M3 8l9 6 9-6"></path>
+        </svg>
+        <span>RSVP</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
