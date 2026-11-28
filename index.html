@@ -435,21 +435,22 @@
         <div class="sy-sec-rule" aria-hidden="true"><span class="sy-moon"></span></div>
 
         <form id="rsvp-form" class="sy-card sy-rsvp-card sy-rsvp-form" novalidate>
-          <p class="sy-rsvp-msg">Your presence on our wedding day is the greatest gift of all. Kindly confirm your attendance below.</p>
+          <p class="sy-rsvp-msg">Your presence on our wedding day is the greatest gift of all. Kindly confirm your attendance via our RSVP form or on WhatsApp.</p>
           <div class="sy-orn" aria-hidden="true">
             <span class="sy-orn-ln"></span>
             <span class="sy-orn-dm"></span>
             <span class="sy-orn-ln sy-orn-ln-r"></span>
           </div>
 
-          <div class="sy-field">
-            <label class="sy-label" for="rsvp-name">Your Name</label>
-            <input id="rsvp-name" class="sy-input" type="text" placeholder="Full name" aria-label="Your name" maxlength="200" required />
+          <a class="sy-btn sy-rsvp-gform-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfliA5A5QKBrfyM4jtStQ3zXLCdJkoZPGm5ym7zAwFKPk0mqA/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">RSVP via Google Form</a>
+
+          <div class="sy-rsvp-or" aria-hidden="true">
+            <span>or RSVP via WhatsApp</span>
           </div>
 
           <div class="sy-field">
-            <label class="sy-label" for="rsvp-phone">Mobile Number <span class="sy-opt">(optional)</span></label>
-            <input id="rsvp-phone" class="sy-input" type="tel" placeholder="+91 98765 43210" aria-label="Mobile number" maxlength="30" />
+            <label class="sy-label" for="rsvp-name">Your Name</label>
+            <input id="rsvp-name" class="sy-input" type="text" placeholder="Full name" aria-label="Your name" maxlength="200" required />
           </div>
 
           <div class="sy-field">
@@ -484,13 +485,15 @@
           </div>
 
           <p id="rsvp-err" class="sy-rsvp-err" style="display:none"></p>
-          <button id="rsvp-submit" type="submit" class="sy-btn">Send RSVP</button>
+          <button id="rsvp-submit" type="submit" class="sy-btn">Send RSVP on WhatsApp</button>
+          <a class="sy-rsvp-wa-direct" href="https://wa.me/919631065093?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20RSVP%20for%20Shabina%20Faiz%20%26%20Md.%20Yasin%20Khan%27s%20Wedding." target="_blank" rel="noopener noreferrer">Or message +91 96310 65093 directly on WhatsApp</a>
         </form>
 
         <div id="rsvp-thanks" class="sy-card sy-rsvp-card sy-rsvp-thanks" style="display:none">
           <span class="sy-moon"></span>
           <h3>Thank You!</h3>
-          <p id="rsvp-thanks-msg">Your reply has been received. We can&rsquo;t wait to celebrate with you!</p>
+          <p id="rsvp-thanks-msg">Your WhatsApp RSVP is ready. We can&rsquo;t wait to celebrate with you, Insha Allah!</p>
+          <a id="rsvp-wa-fallback" class="sy-btn" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Open WhatsApp</a>
         </div>
       </section>
 

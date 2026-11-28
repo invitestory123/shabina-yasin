@@ -1,8 +1,7 @@
 (function () {
   "use strict";
 
-  // Paste your deployed Google Apps Script Web App URL here to auto-log RSVPs into Google Sheets.
-  var GOOGLE_SHEETS_WEBHOOK_URL = "";
+  var WHATSAPP_RSVP_NUMBER = "919631065093";
 
   // Target Nikah timestamp: 18 March 2027, 09:00 PM IST (UTC+05:30)
   var TARGET_TIME = new Date("2027-03-18T21:00:00+05:30").getTime();
@@ -317,12 +316,12 @@
     }
   }
 
-  // RSVP Form -> Google Sheets Integration
+  // RSVP Form -> WhatsApp (+91 96310 65093)
   var rsvpForm = document.getElementById("rsvp-form");
   var rsvpThanks = document.getElementById("rsvp-thanks");
   var rsvpThanksMsg = document.getElementById("rsvp-thanks-msg");
+  var rsvpWaFallback = document.getElementById("rsvp-wa-fallback");
   var rsvpName = document.getElementById("rsvp-name");
-  var rsvpPhone = document.getElementById("rsvp-phone");
   var btnAccept = document.getElementById("btn-accept");
   var btnDecline = document.getElementById("btn-decline");
   var guestsField = document.getElementById("guests-field");
@@ -333,11 +332,9 @@
   var evtHaldi = document.getElementById("evt-haldi");
   var evtNikah = document.getElementById("evt-nikah");
   var rsvpErr = document.getElementById("rsvp-err");
-  var rsvpSubmit = document.getElementById("rsvp-submit");
 
   var attendance = null;
   var guestCount = 1;
-  var submitting = false;
 
   function showRsvpError(msg) {
     if (!rsvpErr) return;
@@ -388,11 +385,8 @@
   if (rsvpForm) {
     rsvpForm.addEventListener("submit", function (e) {
       e.preventDefault();
-      if (submitting) return;
 
       var name = rsvpName ? rsvpName.value.trim() : "";
-      var phone = rsvpPhone ? rsvpPhone.value.trim() : "";
-
       if (!name) {
         showRsvpError("Please enter your name.");
         return;
@@ -412,62 +406,30 @@
         }
       }
 
-      var payload = {
-        timestamp: new Date().toISOString(),
-        name: name,
-        phone: phone,
-        status: attendance === "yes" ? "ACCEPTED" : "DECLINED",
-        guests: attendance === "yes" ? guestCount : 0,
-        events: attendance === "yes" ? eventsList.join(", ") : "None"
-      };
-
-      submitting = true;
       showRsvpError("");
-      if (rsvpSubmit) {
-        rsvpSubmit.disabled = true;
-        rsvpSubmit.textContent = "Sending...";
+
+      var lines = [
+        "Assalamu Alaikum!",
+        "RSVP for Shabina Faiz & Md. Yasin Khan's Wedding",
+        "Name: " + name,
+        "Response: " + (attendance === "yes" ? "Joyfully Accept" : "Regretfully Decline")
+      ];
+      if (attendance === "yes") {
+        lines.push("Guests: " + guestCount);
+        lines.push("Events: " + eventsList.join(", "));
       }
 
-      function finishSubmit() {
-        submitting = false;
-        if (rsvpSubmit) {
-          rsvpSubmit.disabled = false;
-          rsvpSubmit.textContent = "Send RSVP";
-        }
-        try {
-          var existing = JSON.parse(localStorage.getItem("sy_rsvp_responses") || "[]");
-          existing.push(payload);
-          localStorage.setItem("sy_rsvp_responses", JSON.stringify(existing));
-        } catch (err) {}
+      var waUrl = "https://wa.me/" + WHATSAPP_RSVP_NUMBER + "?text=" + encodeURIComponent(lines.join("\n"));
+      window.open(waUrl, "_blank", "noopener,noreferrer");
 
-        rsvpForm.style.display = "none";
-        if (rsvpThanks) rsvpThanks.style.display = "flex";
-        if (rsvpThanksMsg) {
-          rsvpThanksMsg.textContent =
-            attendance === "no"
-              ? "We're so sorry you can't join us. Thank you for letting us know."
-              : "Your reply has been received. We can't wait to celebrate with you, Insha Allah!";
-        }
-      }
-
-      if (GOOGLE_SHEETS_WEBHOOK_URL) {
-        fetch(GOOGLE_SHEETS_WEBHOOK_URL, {
-          method: "POST",
-          mode: "no-cors",
-          headers: { "Content-Type": "text/plain;charset=utf-8" },
-          body: JSON.stringify(payload)
-        })
-          .then(finishSubmit)
-          .catch(function () {
-            submitting = false;
-            if (rsvpSubmit) {
-              rsvpSubmit.disabled = false;
-              rsvpSubmit.textContent = "Send RSVP";
-            }
-            showRsvpError("Network error - please try again.");
-          });
-      } else {
-        finishSubmit();
+      if (rsvpWaFallback) rsvpWaFallback.href = waUrl;
+      rsvpForm.style.display = "none";
+      if (rsvpThanks) rsvpThanks.style.display = "flex";
+      if (rsvpThanksMsg) {
+        rsvpThanksMsg.textContent =
+          attendance === "no"
+            ? "We're so sorry you can't join us. Thank you for letting us know on WhatsApp."
+            : "Your WhatsApp RSVP is ready. We can't wait to celebrate with you, Insha Allah!";
       }
     });
   }

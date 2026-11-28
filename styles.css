@@ -1303,6 +1303,47 @@ body {
   margin-top: 6px;
 }
 
+.sy-rsvp-gform-btn {
+  width: 100%;
+  padding: 18px 24px;
+  text-align: center;
+}
+
+.sy-rsvp-or {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 6px 0 2px;
+  color: #7d5c50;
+  font-family: var(--font-caps);
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.sy-rsvp-or::before,
+.sy-rsvp-or::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(198, 127, 102, 0.5), transparent);
+}
+
+.sy-rsvp-wa-direct {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 14.5px;
+  color: #a4523d;
+  text-align: center;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  margin-top: 2px;
+}
+
+.sy-rsvp-wa-direct:hover {
+  color: #8e4632;
+}
+
 .sy-rsvp-thanks {
   align-items: center;
   gap: 10px;
